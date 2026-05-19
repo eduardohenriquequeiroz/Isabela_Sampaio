@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Isabela Sampaio Beauty</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#222;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:999;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.35);
+    backdrop-filter:blur(12px);
+}
+
+.logo{
+    color:#fff;
+    font-size:24px;
+    font-weight:700;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#ff4fa0;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url('https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:900px;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:72px;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-content p{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:16px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+    display:inline-block;
+}
+
+.btn-pink{
+    background:#ff4fa0;
+    color:white;
+}
+
+.btn-pink:hover{
+    transform:translateY(-4px);
+    background:#ff2d8b;
+}
+
+.btn-white{
+    background:white;
+    color:#111;
+}
+
+.btn-white:hover{
+    transform:translateY(-4px);
+}
+
+/* SECTION */
+
+section{
+    padding:100px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.section-title span{
+    color:#ff4fa0;
+    font-weight:600;
+    letter-spacing:2px;
+}
+
+.section-title h2{
+    font-size:48px;
+    margin-top:10px;
+}
+
+/* SOBRE */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.15);
+}
+
+.about-text h3{
+    font-size:38px;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:2;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* SERVIÇOS */
+
+.services{
+    background:#fff5fa;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+.service-card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    transition:0.4s;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+}
+
+.service-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:18px;
+    margin-bottom:25px;
+}
+
+.service-card h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.service-card p{
+    color:#666;
+    line-height:1.8;
+}
+
+/* PREÇOS */
+
+.pricing-table{
+    overflow-x:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    min-width:600px;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+th{
+    background:#ff4fa0;
+    color:white;
+    padding:22px;
+    font-size:20px;
+}
+
+td{
+    padding:22px;
+    text-align:center;
+    background:white;
+    border-bottom:1px solid #eee;
+    font-size:17px;
+}
+
+/* DIFERENCIAIS */
+
+.features{
+    background:
+    linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.features-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.feature-box{
+    background:rgba(255,255,255,0.08);
+    padding:35px;
+    border-radius:20px;
+    backdrop-filter:blur(8px);
+}
+
+.feature-box h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.feature-box p{
+    line-height:1.8;
+}
+
+/* CTA */
+
+.cta{
+    text-align:center;
+    background:#ff4fa0;
+    color:white;
+    border-radius:35px;
+    padding:70px 40px;
+}
+
+.cta h2{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.cta p{
+    font-size:20px;
+    margin-bottom:35px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    padding:40px 8%;
+    text-align:center;
+}
+
+footer p{
+    margin-top:10px;
+    color:#bbb;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:1000px){
+
+    .hero-content h1{
+        font-size:55px;
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    nav{
+        padding:15px 5%;
+    }
+
+    .menu{
+        display:none;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .section-title h2{
+        font-size:34px;
+    }
+
+    .about-text h3{
+        font-size:30px;
+    }
+
+    .cta h2{
+        font-size:34px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        Isabela Beauty
+    </div>
+
+    <div class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#precos">Preços</a>
+        <a href="#contato">Contato</a>
+    </div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Isabela Sampaio Beauty
+        </h1>
+
+        <p>
+            ✨ Experiência de beleza e bem-estar ✨ <br>
+            Alongamentos • Gel • Blindagem • Spa dos pés • Unhas impecáveis
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="btn btn-pink"
+            href="https://wa.me/5515998370605"
+            target="_blank">
+            Agendar pelo WhatsApp
+            </a>
+
+            <a class="btn btn-white"
+            href="https://www.instagram.com/isabelasampaiobeautyy/"
+            target="_blank">
+            Ver Instagram
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SOBRE -->
+
+<section id="sobre">
+
+    <div class="section-title">
+        <span>SOBRE</span>
+        <h2>Beleza, cuidado e autoestima</h2>
+    </div>
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="about-text">
+
+            <h3>
+                Atendimento premium em Itapetininga - SP
+            </h3>
+
+            <p>
+                A Isabela Sampaio Beauty oferece uma experiência moderna,
+                elegante e totalmente focada no bem-estar e autoestima.
+            </p>
+
+            <p>
+                Especializada em unhas, alongamentos, esmaltação em gel,
+                spa dos pés e técnicas avançadas para deixar suas unhas
+                impecáveis.
+            </p>
+
+            <p>
+                Tudo isso em um ambiente confortável, sofisticado
+                e com atendimento personalizado.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SERVIÇOS -->
+
+<section class="services" id="servicos">
+
+    <div class="section-title">
+        <span>SERVIÇOS</span>
+        <h2>Serviços mais procurados</h2>
+    </div>
+
+    <div class="services-grid">
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1610992015732-2449b76344bc?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Manicure Tradicional</h3>
+
+            <p>
+                Cuticulagem impecável, esmaltação perfeita
+                e acabamento profissional.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Esmaltação em Gel</h3>
+
+            <p>
+                Maior durabilidade, brilho intenso e unhas
+                lindas por muito mais tempo.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Alongamento F1</h3>
+
+            <p>
+                Alongamentos modernos, resistentes e sofisticados
+                para transformar suas unhas.
+            </p>
+
+        </div>
+
+        <div class="service-card">
+
+            <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?q=80&w=1200&auto=format&fit=crop">
+
+            <h3>Pedicure Relaxante</h3>
+
+            <p>
+                Spa dos pés, hidratação e relaxamento completo
+                para o seu conforto.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PREÇOS -->
+
+<section id="precos">
+
+    <div class="section-title">
+        <span>TABELA</span>
+        <h2>Preços dos serviços</h2>
+    </div>
+
+    <div class="pricing-table">
+
+        <table>
+
+            <tr>
+                <th>Serviço</th>
+                <th>Valor</th>
+            </tr>
+
+            <tr>
+                <td>Manicure Tradicional</td>
+                <td>R$ 40,00</td>
+            </tr>
+
+            <tr>
+                <td>Pedicure Tradicional</td>
+                <td>R$ 45,00</td>
+            </tr>
+
+            <tr>
+                <td>Jelly Spa</td>
+                <td>R$ 30,00</td>
+            </tr>
+
+            <tr>
+                <td>Esmaltação em Gel</td>
+                <td>R$ 70,00</td>
+            </tr>
+
+            <tr>
+                <td>Alongamento no Molde F1</td>
+                <td>R$ 130,00</td>
+            </tr>
+
+            <tr>
+                <td>Blindagem das Unhas Naturais</td>
+                <td>R$ 100,00</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- DIFERENCIAIS -->
+
+<section class="features">
+
+    <div class="section-title">
+        <span>DIFERENCIAIS</span>
+        <h2>Por que escolher a Isabela?</h2>
+    </div>
+
+    <div class="features-grid">
+
+        <div class="feature-box">
+
+            <h3>✨ Atendimento Premium</h3>
+
+            <p>
+                Atendimento personalizado com foco total
+                na sua experiência e satisfação.
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <h3>💅 Técnicas Modernas</h3>
+
+            <p>
+                Alongamentos, gel, blindagem e acabamentos
+                modernos e sofisticados.
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <h3>🦶 Spa & Relaxamento</h3>
+
+            <p>
+                Serviços pensados para proporcionar conforto,
+                beleza e relaxamento.
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <h3>📲 Agendamento Fácil</h3>
+
+            <p>
+                Agende rapidamente pelo WhatsApp
+                de forma prática e rápida.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+
+<section id="contato">
+
+    <div class="cta">
+
+        <h2>
+            Agende seu horário agora
+        </h2>
+
+        <p>
+            Atendimento com hora marcada em Itapetininga - SP
+        </p>
+
+        <a class="btn btn-white"
+        href="https://wa.me/5515998370605"
+        target="_blank">
+        Chamar no WhatsApp
+        </a>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>Isabela Sampaio Beauty</h3>
+
+    <p>
+        📍 Avenida Nisshimbo do Brasil, 220 - Central Parque
+    </p>
+
+    <p>
+        © 2026 Todos os direitos reservados.
+    </p>
+
+</footer>
+
+</body>
+</html>
